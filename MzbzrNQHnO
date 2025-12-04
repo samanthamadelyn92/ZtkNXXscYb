@@ -1,0 +1,18 @@
+```python
+import random
+
+numbers = [random.randint(1, 100) for _ in range(20)]
+print(numbers)
+
+sum_numbers = sum(numbers)
+print(f"The sum of the numbers is: {sum_numbers}")
+
+positive_numbers = [num for num in numbers if num > 0]
+print(f"The positive numbers are: {positive_numbers}")
+
+max_number = max(numbers)
+print(f"The maximum number is: {max_number}")
+
+min_number = min(numbers)
+print(f"The minimum number is: {min_number}")
+```
